@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/deepwater_dungeon_map"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/dusty_tomb_map"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/frozen_dungeon_map"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/infested_dungeon_map"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/insidious_dungeon_map"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/lush_dungeon_map"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/muddy_dungeon_map"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/scorched_tomb_map"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "decubed_dungeons:items/random_dungeon_map"
+}

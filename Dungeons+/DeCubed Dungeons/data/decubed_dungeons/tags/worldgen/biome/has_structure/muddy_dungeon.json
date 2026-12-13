@@ -4,11 +4,7 @@
     "minecraft:swamp",
     "minecraft:mangrove_swamp",
     {
-      "id": "terralith:ice_marsh",
-      "required": false
-    },
-    {
-      "id": "terralith:orchid_swamp",
+      "id": "#forge:is_swamp",
       "required": false
     }
   ]

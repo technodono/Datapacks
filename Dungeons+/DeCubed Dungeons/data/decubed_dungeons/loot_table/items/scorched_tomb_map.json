@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:warm_ocean_ruins_map",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": "Burried Scorched Tomb Map",
+              "target": "item_name"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "decubed_dungeons:scorched_tomb",
+              "decoration": "minecraft:ocean_ruin_warm"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

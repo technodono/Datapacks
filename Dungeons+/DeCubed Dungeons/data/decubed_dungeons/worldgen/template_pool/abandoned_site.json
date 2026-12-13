@@ -1,0 +1,185 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_1",
+        "processors": "decubed_dungeons:abandoned_sites/rot_1_lantern"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_2",
+        "processors": "decubed_dungeons:abandoned_sites/rot_1_lantern"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_3",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_4",
+        "processors": "decubed_dungeons:abandoned_sites/rot_7_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_5",
+        "processors": "decubed_dungeons:abandoned_sites/rot_7_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_6",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_7",
+        "processors": "decubed_dungeons:abandoned_sites/rot_7_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_8",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_9",
+        "processors": "decubed_dungeons:abandoned_sites/rot_7_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_10",
+        "processors": "decubed_dungeons:abandoned_sites/rot_7_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_11",
+        "processors": "decubed_dungeons:abandoned_sites/rot_1_lantern"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_12",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_13",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_14",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_15",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_16",
+        "processors": "decubed_dungeons:abandoned_sites/rot_1_lantern"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_17",
+        "processors": "decubed_dungeons:abandoned_sites/rot_1_lantern"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_18",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_19",
+        "processors": "decubed_dungeons:abandoned_sites/rot_1_lantern"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "decubed_dungeons:abandoned_sites/site_20",
+        "processors": "decubed_dungeons:abandoned_sites/rot_4_lanterns"
+      }
+    }
+  ]
+}

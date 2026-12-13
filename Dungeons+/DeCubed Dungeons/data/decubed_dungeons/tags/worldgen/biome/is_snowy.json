@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:snowy_slopes",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_beach",
+    "minecraft:grove",
+    "minecraft:snowy_taiga",
+    "minecraft:jagged_peaks",
+    "minecraft:frozen_river",
+    "minecraft:ice_spikes",
+    "minecraft:ice_caves",
+    {
+      "id": "#forge:is_snowy",
+      "required": false
+    },
+    {
+      "id": "#terralith:cave/ice_caves",
+      "required": false
+    }
+  ]
+}

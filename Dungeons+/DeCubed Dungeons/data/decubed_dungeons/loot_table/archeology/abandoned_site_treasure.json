@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:items/random_dungeon_map",
+          "weight": 60,
+          "modifier": []
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "decubed_dungeons:archeology/abandoned_site_junk",
+          "weight": 40,
+          "modifier": []
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "decubed_dungeons:archaeology/abandoned_site"
+}

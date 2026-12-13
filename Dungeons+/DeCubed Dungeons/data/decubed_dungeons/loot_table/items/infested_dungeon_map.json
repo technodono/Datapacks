@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:jungle_pyramid_map",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": "Burried Infested Dungeon Map",
+              "target": "item_name"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "decubed_dungeons:infested_dungeon",
+              "decoration": "minecraft:jungle_temple"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

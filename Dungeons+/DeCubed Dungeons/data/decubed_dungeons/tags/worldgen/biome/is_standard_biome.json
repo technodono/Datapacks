@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:mushroom_fields",
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:river",
+    "#minecraft:is_hill",
+    "#minecraft:is_savanna",
+    "#minecraft:is_taiga",
+    "#minecraft:is_forest",
+    {
+      "id": "#forge:is_plains",
+      "required": false
+    }
+  ]
+}

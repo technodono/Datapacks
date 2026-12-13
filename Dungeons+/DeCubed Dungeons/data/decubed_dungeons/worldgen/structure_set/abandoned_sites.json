@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "decubed_dungeons:abandoned_site",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1299916203,
+    "frequency": 0.5,
+    "exclusion_zone": {
+      "other_set": "minecraft:trial_chambers",
+      "chunk_count": 6
+    },
+    "spacing": 19,
+    "separation": 8
+  }
+}

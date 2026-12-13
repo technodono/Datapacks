@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:stronghold_biased_to",
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    {
+      "id": "#terralith:all_terralith_biomes",
+      "required": false
+    }
+  ]
+}
