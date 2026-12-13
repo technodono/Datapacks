@@ -8,7 +8,7 @@ This data-pack adds over 30 brand new immersive underground dungeons and structu
 
 `/locate structure decubed_dungeons:<type>` - finds the nearest dungeon of a **specificed type**
 
-`/locate structure decubed_dungeons:dungeon_ruins` - finds the nearest **dungeon ruins**
+`/locate structure decubed_dungeons:abandoned_site` - finds the nearest **abandoned site**
 
 ## Standard Dungeon Types
 > **Cold Dungeon**: The skeleton's bone cold abode  
