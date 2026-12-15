@@ -44,6 +44,7 @@ This data-pack adds over 30 brand new immersive underground dungeons and structu
 ## Dungeons+ Loot
 - Standard dungeons make use of the vanilla loot-tables and will be compatible with most packs
 - Ancient city remnants feature an exclusive loot table that is a nerfed version of the base ancient city loot tables
+- Abandoned sites have exclusive loot-tables for its archeology
 
 ## Pack Integrations
 - Terralith [Dungeons will spawn in terralith biomes]
