@@ -39,7 +39,7 @@ This data-pack adds over 30 brand new immersive underground dungeons and structu
 > **Muddy Dungeon**: Can be found in the swampy areas of your world and is a haven to many bogged and slimes.
 
 ## Other structures
-> **Dungeon Ruins**: We don't know how they got here, only that someone has been here already!
+> **Abandoned Sites**: I don't think explorers are getting much use from these anymore.
 
 ## Dungeons+ Loot
 - Standard dungeons make use of the vanilla loot-tables and will be compatible with most packs
